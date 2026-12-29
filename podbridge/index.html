@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PodBridge · 이어버드 배터리와 소음 제어</title>
+<meta name="description" content="Android 17 이상 휴대폰에서 AirPods의 배터리를 보고 소음 제어 모드를 바꾸는 앱. 루팅 없이 동작합니다.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #ffffff; --text: #1d1d1f; --muted: #60646c; --accent: #1c4fd8; --card: #e9f0ff; --line: #e3e4e8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111113; --text: #f2f2f4; --muted: #b0b4ba; --accent: #8fb2ff; --card: #172447; --line: #2e3135; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  .hero { text-align: center; }
+  .hero img { width: 112px; height: 112px; border-radius: 24px; }
+  h1 { font-size: 40px; margin: 16px 0 4px; letter-spacing: -0.5px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  .tagline { font-size: 18px; color: var(--muted); margin: 0 0 32px; }
+  ul.features { list-style: none; padding: 0; display: grid; gap: 12px; }
+  ul.features li { background: var(--card); border-radius: 14px; padding: 14px 16px; }
+  ul.features strong { display: block; }
+  ul.notes { padding-left: 20px; color: var(--muted); font-size: 15px; }
+  ul.notes li { margin: 4px 0; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+  .trademark { font-size: 13px; color: var(--muted); }
+  footer { margin-top: 40px; font-size: 14px; color: var(--muted); text-align: center; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="PodBridge 아이콘">
+    <h1>PodBridge</h1>
+    <p class="tagline">Android 휴대폰에서 보는 AirPods 배터리와 소음 제어</p>
+  </div>
+
+  <section lang="ko">
+  <ul class="features">
+    <li><strong>배터리를 한눈에</strong>왼쪽, 오른쪽, 케이스의 배터리를 보여 줍니다. AirPods가 실제로 보내 준 값만 표시하고, 받지 못한 값은 비워 둡니다.</li>
+    <li><strong>소음 제어</strong>끔, 노이즈 캔슬링, 주변음 허용, 적응형 중에서 고릅니다.</li>
+    <li><strong>세부 설정</strong>대화 인지, 빼면 일시정지, 길게 누르기 동작, 이름 변경 등. AirPods가 현재 값을 알려 준 항목만 나오므로 모델에 따라 목록이 다릅니다.</li>
+    <li><strong>배터리 기록과 분석</strong>시간당 소모율, 예상 잔여 사용 시간, 사용 시간 그래프, 저전력 알림. 분석 값은 기록으로 계산한 추정입니다.</li>
+    <li><strong>가입 없이, 기록은 내 휴대폰에만</strong>계정이 없고, 배터리 기록과 설정은 휴대폰 밖으로 보내지 않습니다. 위치 권한을 쓰지 않습니다.</li>
+  </ul>
+
+  <h2>알아 두세요</h2>
+  <ul class="notes">
+    <li>Android 17 이상에서만 설치됩니다. 루팅은 필요 없습니다.</li>
+    <li>실제 기기 확인은 Galaxy S23 Ultra(Android 17) 한 대에서 했습니다. 다른 휴대폰이나 AirPods 모델에서는 일부 기능이 동작하지 않을 수 있습니다.</li>
+    <li>AirPods의 모든 기능이 Android에서 되는 것은 아닙니다.</li>
+    <li>연결을 유지하려고 백그라운드에서 실행되며, 그동안 알림이 표시됩니다.</li>
+    <li>앱에는 광고(Google AdMob)가 표시됩니다.</li>
+  </ul>
+  <p class="trademark">AirPods는 Apple Inc.의 상표입니다. PodBridge는 독립적으로 만든 앱이며 Apple과 제휴하거나 Apple의 승인을 받지 않았습니다.</p>
+  </section>
+
+  <hr>
+
+  <section lang="en">
+  <h2>PodBridge in English</h2>
+  <p>PodBridge shows the battery of your AirPods (left, right, and case) on an Android phone and lets you switch noise control modes (Off, Noise cancellation, Transparency, Adaptive) and change other settings. It works without root.</p>
+  <ul class="notes">
+    <li>Installs on Android 17 or later only.</li>
+    <li>Tested on one device, a Galaxy S23 Ultra running Android 17. Some features may not work on other phones or AirPods models.</li>
+    <li>Not every AirPods feature is available on Android.</li>
+    <li>No account. Battery history and settings stay on your phone. The app does not use location permission.</li>
+    <li>The app shows ads (Google AdMob).</li>
+  </ul>
+  <p class="trademark">AirPods is a trademark of Apple Inc. PodBridge is an independent app and is not affiliated with, sponsored by, or endorsed by Apple.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">개인정보처리방침 · Privacy Policy</a><br>
+    문의 · Contact: <a href="mailto:clipbab.whitelhg@gmail.com">clipbab.whitelhg@gmail.com</a><br>
+    <a href="../">ClipBaB 개발자의 다른 앱 · More from this developer</a><br>
+    © 2026 PodBridge
+  </footer>
+</main>
+</body>
+</html>
